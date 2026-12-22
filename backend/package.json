@@ -1,0 +1,1 @@
+{"name":"fitos-backend","version":"1.0.0","scripts":{"seed":"node seed.js","start":"node server.js"},"dependencies":{"better-sqlite3":"^11.0.0","cors":"^2.8.5","express":"^4.19.2"}}
