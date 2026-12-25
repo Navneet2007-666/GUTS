@@ -1,4 +1,4 @@
-# FitOS – Fitness & Body Transformation
+# GUTS – Fitness & Body Transformation
 
 Mobile-friendly fitness web app: calorie and macro calculator, weight tracking, workout splits, exercise library with a front/back muscle map, food database and profile. Dark and light themes. Data is saved in the browser.
 
